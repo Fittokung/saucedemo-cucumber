@@ -1,0 +1,1 @@
+Browser เปิดหน้า Sauce Demo, ระบบกรอก username/password อัตโนมัติ, เปลี่ยนหน้าไป inventory และแสดง error message ในกรณี invalid login
